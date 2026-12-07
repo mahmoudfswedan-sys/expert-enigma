@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مكرر الواي فاي</string>
+    <string name="label_name">اسم الشبكة الجديدة</string>
+    <string name="label_pass">كلمة السر (8 أحرف على الأقل)</string>
+    <string name="start">تشغيل المكرر</string>
+    <string name="stop">إيقاف</string>
+    <string name="copied">تم النسخ</string>
+
+    <string name="status_idle">متوقف</string>
+    <string name="status_starting">جاري التشغيل…</string>
+    <string name="status_group_ok">تم إنشاء الشبكة، جاري تشغيل البروكسي…</string>
+    <string name="status_group_fail">فشل إنشاء الشبكة: %1$s</string>
+    <string name="status_proxy_fail">فشل تشغيل البروكسي: %1$s</string>
+    <string name="status_running">✅ المكرر يعمل</string>
+    <string name="status_no_wifi">⚠️ الشبكة شغالة لكن الهاتف غير متصل بواي فاي فيه إنترنت</string>
+    <string name="status_p2p_lost">انقطعت خدمة Wi-Fi Direct</string>
+    <string name="status_stopped">تم الإيقاف</string>
+
+    <string name="reason_unsupported">الجهاز لا يدعم Wi-Fi Direct</string>
+    <string name="reason_busy">الواي فاي مشغول، أعد المحاولة</string>
+    <string name="reason_error">خطأ داخلي، أطفئ الواي فاي وشغّله ثم أعد المحاولة</string>
+
+    <string name="err_pass">كلمة السر لازم تكون بين 8 و63 حرف</string>
+    <string name="err_wifi_off">شغّل الواي فاي واتصل بالراوتر أولاً</string>
+    <string name="err_location_off">في هذا الإصدار من أندرويد لازم تشغّل الموقع (GPS) حتى يشتغل Wi-Fi Direct</string>
+    <string name="err_permission">لازم توافق على الصلاحية حتى يشتغل المكرر</string>
+
+    <string name="info_idle">بعد التشغيل ستظهر هنا بيانات الشبكة والبروكسي.</string>
+    <string name="info_template">📶 الشبكة: %1$s\n🔑 كلمة السر: %2$s\n\n🌐 البروكسي (يدوي):\n   الخادم: %3$s\n   المنفذ: %4$d\n\nأو تلقائي (PAC):\n   http://%5$s:%6$d/proxy.pac</string>
+    <string name="stats_template">الأجهزة المتصلة: %1$d   |   الاتصالات النشطة: %2$d\n⬇️ تنزيل: %3$s   ⬆️ رفع: %4$s</string>
+
+    <string name="notif_starting">جاري التشغيل…</string>
+    <string name="notif_running">%1$s — %2$d جهاز متصل</string>
+
+    <string name="howto">طريقة الاستخدام:\n1) خلّي هذا الهاتف في مكان يوصله فيه واي فاي الراوتر كويس (مثلاً في منتصف المسافة).\n2) اضغط تشغيل.\n3) من الجهاز الثاني اتصل بالشبكة اللي تبدأ بـ DIRECT- بكلمة السر الظاهرة.\n4) في إعدادات الشبكة على الجهاز الثاني: البروكسي ← يدوي ← اكتب الخادم والمنفذ الظاهرين فوق (أو اختر تلقائي وحط رابط PAC).\n\nملاحظة: المتصفح ومعظم التطبيقات تمر عبر البروكسي. بعض الألعاب ومكالمات الفيديو قد لا تعمل لأنها لا تستخدم البروكسي.\nاضغط مطولاً على البيانات لنسخها.</string>
+</resources>
